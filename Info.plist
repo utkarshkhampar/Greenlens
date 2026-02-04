@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>$(DEVELOPMENT_LANGUAGE)</string>
+    <key>CFBundleDisplayName</key>
+    <string>GreenLens</string>
+    
+    <!-- ADD THESE TWO KEYS -->
+    <key>NSCameraUsageDescription</key>
+    <string>GreenLens needs camera access to scan and analyze items for sustainability recommendations.</string>
+    
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>GreenLens needs photo library access to analyze images of items for sustainability guidance.</string>
+    <!-- END OF NEW KEYS -->
+    
+    <!-- Rest of your Info.plist content -->
+</dict>
+</plist>
